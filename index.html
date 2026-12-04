@@ -87,8 +87,8 @@
    No em dashes anywhere in any string.
    ============================================================================ */
 const DATA = {
-  periodLabel: "July 23 – December 3, 2026",
-  periodDays: 134,
+  periodLabel: "July 23 – December 4, 2026",
+  periodDays: 135,
 
   kpis: {
     spend:         15500.07,
@@ -301,6 +301,8 @@ const DATA = {
 
   // level: "high" | "med" | "" (plain).  Body may contain <code> and <strong>.
   flags: [
+    { level:"high", title:"No new orders counted this run, ad spend not refreshed",
+      body:"24 new orders checked (#187911 to #187934), plus #187910 checked again. None qualify, so verified sales stay at $108,854.81 and 888 orders. Ad spend and every ad row are carried forward from Dec 3 ($15,500.07) because I could not reach the Meta ad account this run, so the return and ad figures are not updated. Nothing new is held for your decision. Not counted, no ad click in the visit history: #187910 (three Custom Frame Kits, Google and direct only), #187912 (Cowboys frame kit, ChatGPT and direct only), #187913 (8 Bruins Mystery Puck Drops, $200.00, direct only), #187916 (Bruins Mystery Puck Drop, $25.00, direct only), #187917 (Lindros ticket, email only), #187923 (Sandlot ticket and $5 cert, email only), #187929 (Eagles frame kit, email only), #187931 and #187933 (Kruk 12 Days of Deals jerseys, sales channel 9863250, Shop app or direct only). Not counted, paid click too old: #187932 (Kruk jersey $99.00, channel 9863250; Facebook click on Nov 16, 18 days earlier, and the jersey is not advertised). Excluded Shop app orders for products that are not advertised: #187911, #187914, #187918, #187919, #187921, #187926, #187927, #187928, #187930, #187934. Excluded marketplace orders: eBay #187915, #187922, #187924 and Walmart #187920, #187925. #187932 was added to the Facebook and Instagram store-wide estimate." },
     { level:"high", title:"No new orders counted this run",
       body:"59 new orders checked (#187852 to #187910). None qualify, so verified sales stay at $108,854.81 and 888 orders. Held for your decision: #187855 (Shop app, Flyers Mystery Puck Drop, $30.00, no visit history), joining #187850 from last run. Not counted, no ad click in the visit history: #187854 (frame kit, Bing only), #187865 (frame kit, Google and direct only), #187883 (frame kit, organic Google shopping only), #187890 (Legion of Doom jersey, Bing only), #187892 (76ers Starting Five photo, direct only, with a discount code), #187895 (frame kit, DuckDuckGo and direct only). Checked again next run: #187910 (three Custom Frame Kits, $209.97) because its visit data is not ready yet. Excluded Shop app orders for products that are not advertised: #187856, #187861, #187867, #187873, #187876, #187881, #187886, #187891, #187899, #187900, #187903, #187907. Ad spend is $15,500.07, up $117.16. Two new Dynasty app carousel ads started on Dec 3." },
     { level:"high", title:"2 orders counted this run, $118.00",
@@ -662,8 +664,8 @@ const DATA = {
       body:"Zero inventory, zero sales against $15.28 of spend across the full period." },
   ],
 
-  storeWide: { orders: 8102, value: 850198.76, socialOrders: 852, socialValue: 108665.25 },
-  totalOrdersScanned: 8102,
+  storeWide: { orders: 8126, value: 852453.52, socialOrders: 853, socialValue: 108780.76 },
+  totalOrdersScanned: 8126,
 
   // Assisted sales: Meta ad touched the journey but a non-Meta channel closed it.
   // Shown on its own tile, never folded into kpis.verifiedSales or kpis.roas.
