@@ -93,11 +93,11 @@ const DATA = {
   kpis: {
     spend:         17062.70,
     spendFoot:     "50 campaigns, 22 delivering",
-    verifiedSales: 112285.74,
+    verifiedSales: 112409.74,
     roas:          6.6,
-    units:         1551,
-    companionUnits: 236,
-    orders:        916,
+    units:         1552,
+    companionUnits: 237,
+    orders:        917,
     avgOrder:      122.58,
     promoUses:     2,
     promoFoot:     "MARSH25 ran Aug 4 through Aug 11, now expired"
@@ -126,7 +126,7 @@ const DATA = {
     { name: "Brandon Marsh Phillies Autographed 11×14 Print, 12 Days of Deals BONUS (2 orders counted)", units: 3, revenue: 117.00, orders: 2 },
     { name: "Philadelphia Flyers “The Penalty Box Party” Celebration Photo (1 order counted)", units: 1, revenue: 17.99, orders: 1 },
     { name: "Zach Ertz Philadelphia Eagles Super Bowl LII Touchdown Football Photo (1 order counted)", units: 1, revenue: 12.99, orders: 1 },
-    { name: "Zach Ertz Philly Legend Experience Tickets (9 orders counted)", units: 12, revenue: 1518.00, orders: 9 },
+    { name: "Zach Ertz Philly Legend Experience Tickets (10 orders counted)", units: 13, revenue: 1637.00, orders: 10 },
     { name: "Eric Lindros Hockey Hall of Fame Experience Tickets (14 orders counted)", units: 25, revenue: 3025.00, orders: 14 },
     { name: "Eric Lindros Inscription Ticket Add-On (1 order counted)", units: 2, revenue: 80.00, orders: 1 },
     { name: "Legion of Doom Autographed Philadelphia Flyers 11×14 Photo (LeClair, Renberg) (1 order counted)", units: 1, revenue: 89.99, orders: 1 },
@@ -285,7 +285,7 @@ const DATA = {
     { name: "Dynasty App Carousel 2 Proven Winners (new)", status:"live", spend:266.80, ctr:1.11, cpp:14.04, sales:284.98, roas:1.1, tagText:"Dynasty app ad, launched Dec 3. 3 confirmed orders, credited here because Meta credits them here. The newest, #188288 ($25.00 Mystery Photograph Drop), clicked the ad named carousel2-proven-winners-app-offer 1 minute before buying, and Meta's value here rose by exactly its $30.95 total. Meta reports 19 purchases ($2,755.24), 16 not matched to confirmed orders" },
     { name: "Dynasty App Carousel 1 In-Home Top Sellers (new)", status:"live", spend:274.23, ctr:1.55, cpp:13.71, sales:438.99, roas:1.6, tagText:"Dynasty app ad, launched Dec 3. 5 confirmed orders, credited here because each was the last ad clicked. The newest, #188553 (Penalty Box Party celebration photo, $17.99; clicked the ad named carousel1-in-home-top-sellers on Dec 4, about 4 days before buying). Before that, #188465 (2 Brandon Marsh 11x14 photos, $78.00, sales channel 9863250; clicked the ad named carousel1-in-home-top-sellers on Dec 5, about 2 days before buying). Before that, #188442 (Zach Ertz ticket, $119.00, plus a $5.00 certificate), clicked the ad named carousel1-in-home-top-sellers about 4 hours before buying. Before that, #188328 (2 Flyers Mystery Puck Drops and 3 Mystery Photograph Drops, $125.00), clicked the ad named carousel1-in-home-top-sellers on Dec 4, 3 days before buying. Meta reports 20 purchases ($2,554.95), 15 not matched to confirmed orders. Its purchase of $93.91 matches #188289, which had only a Google visit, so it is not counted" },
     { name: "Dynasty App Static C1 Launch (new)", status:"paused", spend:1.41, ctr:1.31, cpp:null, sales:null, roas:null, tagText:"Dynasty app ad, launched Nov 21" },
-    { name: "BF26 Eagles LIX Team Signed Helmet (new)", status:"live", spend:392.44, ctr:4.74, cpp:13.53, sales:1618.96, roas:4.1, tagText:"Black Friday ad, launched Nov 22. 9 confirmed orders. The newest, #188409 (Zach Ertz ticket, $139.00), clicked the ad named eagles-lix-team-helmet-bf-new2-1122 6 minutes before buying. Meta reports 29 purchases" },
+    { name: "BF26 Eagles LIX Team Signed Helmet (new)", status:"live", spend:392.44, ctr:4.74, cpp:13.53, sales:1737.96, roas:4.4, tagText:"Black Friday ad, launched Nov 22. 10 confirmed orders. The newest, #188498 (Zach Ertz ticket, $119.00, plus a $5.00 certificate), last clicked this ad on Nov 27 and is counted at your direction because Zach Ertz tickets are now an advertised product. Before that, #188409 (Zach Ertz ticket, $139.00), clicked the ad named eagles-lix-team-helmet-bf-new2-1122 6 minutes before buying. Meta reports 29 purchases" },
     { name: "BF26 Retargeting SANTA25 (new)", status:"live", spend:484.79, ctr:3.97, cpp:10.10, sales:3146.88, roas:6.5, tagText:"Retargeting ad for the SANTA25 offer, launched Nov 22. 21 confirmed orders. The newest, #188467 (Brandon Marsh 11x14 photo, $39.00, sales channel 9863250; clicked the ad named retargeting-santa25-bf-new2-1122 on Dec 5, about 2.8 days before buying). Before that, #188356 (Zach Ertz ticket, $139.00, plus a $49.00 inscription and a $5.00 certificate), clicked the ad named retargeting-santa25-bf-new2-1122 on Dec 1, 6 days before buying. Meta reports 48 purchases" },
     { name: "BF26 Owen Tippett Scream Spotlight (new)", status:"live", spend:170.56, ctr:2.47, cpp:14.21, sales:506.96, roas:3.0, tagText:"Black Friday ad, launched Nov 22. 7 confirmed orders. Meta reports 12 purchases" },
     { name: "BF26 Howie Roseman Mini Helmet (new)", status:"paused", spend:85.62, ctr:4.22, cpp:28.54, sales:118.00, roas:1.4, tagText:"Black Friday ad, launched Nov 22, now paused. 2 confirmed orders ($39.00 Tippett framed 8x10 Black Friday Deal, last paid click on this ad 6 hours before buying; $79.00 Howie Roseman mini helmet, arrived from a Facebook link with no ad tag). Meta reports 3 purchases, matched to other ads in our records" },
@@ -301,13 +301,15 @@ const DATA = {
     { name: "Sandlot Holiday C1 Holiday Card Photo (new)", status:"live", spend:3.87, ctr:2.69, cpp:3.87, sales:null, roas:null, tagText:"Sandlot holiday ad, launched Nov 28. Meta reports 1 purchase ($129.00), not matched to a confirmed order" },
     { name: "Deleted Black Friday relaunch ads (new)", status:"paused", spend:36.43, ctr:2.03, cpp:18.21, sales:39.99, roas:1.1, tagText:"Nine relaunch ads made Nov 22 were deleted in Meta. Meta no longer itemizes their spend, so this is the account total minus the ads still listed. 1 confirmed order" },
   ],
-  adTotals: { spend:17062.70, ctr:4.80, cpp:9.96, sales:108369.83, roas:6.6 },
+  adTotals: { spend:17062.70, ctr:4.80, cpp:9.96, sales:108488.83, roas:6.6 },
 
-  reconcile: { discountCodes: -1513.45, companionRevenue: 5429.36, net: 112285.74 },
+  reconcile: { discountCodes: -1513.45, companionRevenue: 5434.36, net: 112409.74 },
   metaReported: { value: 221279.67, purchases: 1713 },
 
   // level: "high" | "med" | "" (plain).  Body may contain <code> and <strong>.
   flags: [
+    { level:"high", title:"1 order counted by your ruling, $119.00",
+      body:"Ruling applied: you confirmed Zach Ertz tickets are an advertised product now that they have their own ad, so #188498 counts. #188498 (Zach Ertz ticket, $119.00, plus a $5.00 certificate in the same cart; paid clicks on the Eagles LIX ad on Nov 23 and Nov 27, then an untagged Facebook visit) is credited to the Eagles LIX ad, the last ad it clicked. Verified sales are now $112,409.74 across 917 orders. Ad spend is unchanged at $17,062.70. I did not go back through earlier Zach Ertz ticket orders that were not counted under the old rule (for example ones whose last paid click was 7 days or older, and held #188476). Say the word and I will recheck them under the new rule." },
     { level:"high", title:"3 orders counted this run, $399.99",
       body:"25 new orders checked (#188568 to #188592), plus #188564 to #188567 checked again now that their visit data is ready. Counted, all from the Zach Ertz ad (ertz-experience-tickets) and all credited to that ad: #188564 (Zach Ertz football photo, $12.99, product not advertised; paid click on the Zach Ertz ad 5 minutes before buying), #188575 (Zach Ertz ticket, $139.00; paid click 9 minutes before buying) and #188588 (2 Zach Ertz tickets, $248.00; paid clicks on the Zach Ertz ad, the last 2.5 minutes before buying). The Zach Ertz ad now shows 7 confirmed orders against Meta's 11 purchases. Verified sales are now $112,285.74 across 916 orders. STILL OPEN for you: do Zach Ertz tickets count as an advertised product now that they have their own ad? If yes, #188498 (ticket $119.00 and a $5.00 certificate; Eagles LIX ad clicks on Nov 23 and Nov 27, then an untagged Facebook visit) would also count. Right now I treat Ertz as not advertised, so it is not counted. No new holds. Still held for your decision: #188542, #188476, #188374, #188315, #188343, #187982, #188043 and #188282. Offered, not counted (untagged Facebook or Instagram visit, no ad click): #188567 (2 Zach Ertz tickets, $268.00), #188574 ($139.00), #188576 ($129.00), #188589 (2 tickets plus a certificate, $273.30; Facebook visit, then direct and an email app) and #188591 (2 tickets, $268.00; an email click on Nov 28 and Instagram visits). Not counted, no ad click (Google, Bing, direct or similar only): #188566 (Zach Ertz ticket), #188569, #188570 (2 Zach Ertz tickets), #188571, #188572 (2 Zach Ertz tickets), #188579, #188580, #188585 (Zach Ertz tickets), #188586 (Jagr jersey) and #188587. Sales channel 9863250 with no paid click, not counted: #188573, #188577, #188581 and #188582 (all Jagr jersey, 12 Days of Deals). Excluded Shop app orders for products that are not advertised: #188565, #188568 and #188578. Excluded in-store: #188583, #188584 and #188590. Excluded eBay: #188592. Every visit record is ready, nothing is waiting. Ad spend is $17,062.70, up $68.30. Meta reports 10 more purchases ($1,730.59 more value) since the last run: 7 on the Zach Ertz ad (3 match confirmed orders above, plus the 2 counted last run), 1 on the Maxey Action ad, 1 on the Penalty Box Party relaunch ad and 1 on Carousel 1; those last three do not match any confirmed order." },
     { level:"high", title:"2 orders counted this run, $367.00",
