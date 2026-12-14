@@ -93,12 +93,12 @@ const DATA = {
   kpis: {
     spend:         18825.26,
     spendFoot:     "50 campaigns, 22 delivering",
-    verifiedSales: 126668.08,
+    verifiedSales: 126737.08,
     roas:          6.7,
-    units:         1749,
-    companionUnits: 268,
-    orders:        1036,
-    avgOrder:      122.27,
+    units:         1750,
+    companionUnits: 269,
+    orders:        1037,
+    avgOrder:      122.22,
     promoUses:     2,
     promoFoot:     "MARSH25 ran Aug 4 through Aug 11, now expired"
   },
@@ -108,7 +108,7 @@ const DATA = {
   products: [
     { name: "Saquon Barkley Pre-Sale",                  units: 32,  revenue: 9776.00, orders: 21 },
     { name: "Phillies Triple Event Autograph Tickets",  units: 118, revenue: 5159.00, orders: 64 },
-    { name: "Flyers Autographed Mystery Puck",          units: 349, revenue: 9225.00, orders: 202 },
+    { name: "Flyers Autographed Mystery Puck",          units: 350, revenue: 9255.00, orders: 203 },
     { name: "Brandon Marsh “Ring the Bell” jersey",     units: 1,   revenue: 379.99, orders: 1  },
     { name: "Brandon Marsh signed LE 16×20",            units: 6,   revenue: 1399.94, orders: 6  },
     { name: "Jalen Hurts Cigar & Trophy 16×20",         units: 19,  revenue: 1929.83,  orders: 19 },
@@ -282,7 +282,7 @@ const DATA = {
     { name: "BF26 Tim Thomas Cup Puck (new)", status:"paused", spend:132.99, ctr:3.85, cpp:14.78, sales:146.99, roas:1.1, tagText:"Black Friday ad, launched Nov 5" },
     { name: "BF26 Barkley Reverse Hurdle Frame (new)", status:"paused", spend:198.19, ctr:2.80, cpp:28.31, sales:92.98, roas:0.5, tagText:"Black Friday ad, launched Nov 5" },
     { name: "BF26 Cena Engraved Frame (new)", status:"paused", spend:134.43, ctr:4.33, cpp:16.80, sales:387.97, roas:2.9, tagText:"Black Friday ad, launched Nov 5" },
-    { name: "BF26 Flyers Mystery Puck (new)", status:"live", spend:954.57, ctr:2.56, cpp:14.04, sales:3839.98, roas:4.0, tagText:"Black Friday ad, launched Nov 5. Two more orders credited here (#188027 and #188030), because Meta credits them here. The newest, #188471 (Flyers Mystery Puck Drop, $30.00), clicked the ad named flyers-mystery-puck 1 minute before buying. #188642 (2 Flyers Mystery Puck Drops, $50.00) was moved to the Evergreen Puck ad at your direction" },
+    { name: "BF26 Flyers Mystery Puck (new)", status:"live", spend:954.57, ctr:2.56, cpp:14.04, sales:3869.98, roas:4.1, tagText:"Black Friday ad, launched Nov 5. 1 more in the latest run, $30.00: #189902 (1 Puck Drop, with a $39.00 Schwarber photo in the same cart counted as a companion item; clicked the ad named flyers-mystery-puck on Nov 28, then came back later through direct and Google visits, counted because the Puck Drop is an advertised product). Before that, two more orders credited here (#188027 and #188030), because Meta credits them here. The newest, #188471 (Flyers Mystery Puck Drop, $30.00), clicked the ad named flyers-mystery-puck 1 minute before buying. #188642 (2 Flyers Mystery Puck Drops, $50.00) was moved to the Evergreen Puck ad at your direction" },
     { name: "BF26 Flyers Mystery Photo (new)", status:"paused", spend:405.22, ctr:2.40, cpp:13.07, sales:904.00, roas:2.2, tagText:"Black Friday ad, launched Nov 5" },
     { name: "BF26 Bergeron Panorama (new)", status:"live", spend:625.77, ctr:2.74, cpp:9.78, sales:1641.98, roas:2.6, tagText:"Black Friday ad, launched Nov 5. The newest confirmed order, #189252 (a Zdeno Chara Bruins signed hockey puck, $33.00, Facebook Shop order, a product that is not advertised; the last paid click was the ad named bergeron-panorama on Dec 6, about 5.2 days before buying, then Google, direct and untagged Instagram visits; Meta credits this order $35.06 to the Retargeting ad instead). Before that, #189128 (a Marcus Jones Patriots signed 8x10 photo, $19.00, a product that is not advertised; the last paid click was the ad named bergeron-panorama on Dec 4, about 6.4 days before buying, then direct and Google visits). Meta added 2 purchases here, $71.90 together, which fits #189128 ($24.95) plus a $46.95 purchase. Before that, #188997 (2 Zdeno Chara Bruins pucks, $66.00, a product that is not advertised; the last paid click was the ad named bergeron-panorama on Dec 6, about 4.1 days before buying, then untagged Facebook visits). Meta added a purchase of $73.95 here, the same as its total. Another purchase, $46.95, was added this run, the same total as #189066, #189075 and #189076 (Michkov app orders with no counted ad click)" },
     { name: "BF26 Maxey Celebration 11×14 (new)", status:"paused", spend:265.31, ctr:3.13, cpp:26.53, sales:397.00, roas:1.5, tagText:"Black Friday ad, launched Nov 5" },
@@ -330,13 +330,15 @@ const DATA = {
     { name: "Sandlot Holiday C1 Holiday Card Photo (new)", status:"live", spend:8.19, ctr:3.61, cpp:2.73, sales:null, roas:null, tagText:"Sandlot holiday ad, launched Nov 28. Meta reports 2 purchases ($273.30), not matched to a confirmed order. The newest, $144.30, is the same total as #188659 (Zach Ertz ticket and a certificate), but that order shows only Microsoft Copilot visits, so it is not counted" },
     { name: "Deleted Black Friday relaunch ads (new)", status:"paused", spend:30.93, ctr:2.02, cpp:15.46, sales:39.99, roas:1.3, tagText:"Nine relaunch ads made Nov 22 were deleted in Meta. Meta no longer itemizes their spend, so this is the account total minus the ads still listed. 1 confirmed order" },
   ],
-  adTotals: { spend:18825.26, ctr:4.67, cpp:9.69, sales:122248.58, roas:6.7 },
+  adTotals: { spend:18825.26, ctr:4.67, cpp:9.69, sales:122278.58, roas:6.7 },
 
-  reconcile: { discountCodes: -1609.86, companionRevenue: 6029.36, net: 126668.08 },
+  reconcile: { discountCodes: -1609.86, companionRevenue: 6068.36, net: 126737.08 },
   metaReported: { value: 249708.72, purchases: 1943 },
 
   // level: "high" | "med" | "" (plain).  Body may contain <code> and <strong>.
   flags: [
+    { level:"high", title:"1 order counted this run, $69.00",
+      body:"1 order counted, $30.00 plus $39.00 in the same cart. 2 new orders checked (#189901, #189902). BF26 Flyers Mystery Puck ad, $30.00: #189902 (1 Puck Drop; the Schwarber photo, $39.00, is counted as a companion item). The buyer clicked the ad named flyers-mystery-puck on Nov 28 and came back later through direct and Google visits. It counts because the Puck Drop is an advertised product, and the click is the last ad click. Excluded by store rule: #189901 (eBay). Ad spend is $18,825.26, unchanged, and Meta reports no new purchases. Open decisions from earlier runs are unchanged." },
     { level:"high", title:"No orders counted this run",
       body:"No orders counted this run. 14 new orders checked (#189887 to #189900). None came from an ad click: #189889 and #189893 (ChatGPT), #189891 and #189892 (direct), #189897 (Google), #189896 (app order, Shop app link only). Excluded by store rule: 4 Shop app orders (#189888, #189894, #189898, #189900), 3 Collective orders (#189887, #189895, #189899), 1 Walmart (#189890) and 1 eBay (#189886). Meta reports 1 more purchase ($39.17) on the Carousel 3 Locker Room Evergreen ad. That is the same total as #189880 (Tippett, Dvorak, York photo pack, untagged Facebook only, offered last run and not counted). Say the word if you want it counted. Ad spend is $18,825.26, up $6.75. Open decisions from earlier runs are unchanged." },
     { level:"high", title:"1 order counted this run, $30.00",
@@ -798,8 +800,8 @@ const DATA = {
       body:"Zero inventory, zero sales against $15.28 of spend across the full period." },
   ],
 
-  storeWide: { orders: 10092, value: 1034006.00, socialOrders: 1166, socialValue: 145377.12 },
-  totalOrdersScanned: 10092,
+  storeWide: { orders: 10094, value: 1034160.00, socialOrders: 1167, socialValue: 145462.93 },
+  totalOrdersScanned: 10094,
 
   // Assisted sales: Meta ad touched the journey but a non-Meta channel closed it.
   // Shown on its own tile, never folded into kpis.verifiedSales or kpis.roas.
