@@ -71,6 +71,7 @@
   ul.flags .bd{font-size:13px;color:var(--ink-2)}
   code{background:var(--surface-0);border:1px solid var(--line);border-radius:4px;padding:1px 5px;
     font-size:12px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+  a{color:var(--s1)}
   .src{font-size:12px;color:var(--ink-3);margin-top:20px;line-height:1.6}
   @media (max-width:620px){ .row{grid-template-columns:1fr} .row .name{text-align:left} }
 </style>
@@ -944,36 +945,7 @@ ${D.assisted ? `<p class="note" style="margin:-6px 0 18px">Assisted sales are pu
     })))}</div>
 </section>
 
-<section>
-  <h2>Spend against verified return, by ad</h2>
-  <p class="note">Meta&rsquo;s own reported purchase value is shown for contrast. It counts every purchase by anyone who saw the ad, store-wide, so it runs far above what the orders actually confirm.</p>
-  <table>
-    <thead><tr><th>Ad</th><th>Spend</th><th>CTR</th><th>Cost / purchase</th><th>Verified sales</th><th>Verified ROAS</th></tr></thead>
-    <tbody>${D.ads.map(adRow).join("")}</tbody>
-    <tfoot><tr><td>Total</td><td>${money(D.adTotals.spend)}</td><td>${pct(D.adTotals.ctr)}</td>
-      <td>${money(D.adTotals.cpp)}</td><td>${money(D.adTotals.sales)}</td><td>${roas(D.adTotals.roas)}</td></tr></tfoot>
-  </table>
-  <p class="note" style="margin:16px 0 14px">Order-level discount codes across those ${D.kpis.orders} orders came to
-    <strong>${money(D.reconcile.discountCodes).replace("$-","&minus;$")}</strong>, bringing verified net revenue to
-    <strong>${money(D.reconcile.net)}</strong> once the ${D.kpis.companionUnits} companion items bought in the same carts
-    (${money(D.reconcile.companionRevenue)}) are included. That is the number in the ROAS tile above.</p>
-
-  <div class="legend">
-    <span class="key"><span class="dot" style="background:var(--s1)"></span> Confirmed in Shopify orders</span>
-    <span class="key"><span class="dot" style="background:var(--s2)"></span> Reported by Meta</span>
-  </div>
-  <div class="bars">
-    ${(() => {
-      const max = Math.max(D.reconcile.net, D.metaReported.value);
-      return `<div class="row"><div class="name">Confirmed in Shopify orders</div><div class="track">
-        <div class="bar" style="width:${(D.reconcile.net/max*100).toFixed(1)}%"></div>
-        <span class="val">${money(D.reconcile.net)}</span></div></div>
-      <div class="row"><div class="name">Reported by Meta</div><div class="track">
-        <div class="bar alt" style="width:${(D.metaReported.value/max*100).toFixed(1)}%"></div>
-        <span class="val">${money(D.metaReported.value)} <em>${D.metaReported.purchases} purchases</em></span></div></div>`;
-    })()}
-  </div>
-</section>
+<p class="src" style="margin:-6px 0 18px"><a href="ads.html">See spend and verified return by ad</a></p>
 
 ${D.promo ? `
 <section>
